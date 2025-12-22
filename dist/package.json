@@ -1,0 +1,67 @@
+{
+    "name": "n8n-nodes-intelliprint",
+    "version": "1.0.0",
+    "description": "Send letters and postcards with Intelliprint's n8n node",
+    "license": "MIT",
+    "homepage": "https://github.com/Intelliprint/n8n-nodes-intelliprint",
+    "keywords": [
+        "n8n-community-node-package",
+        "n8n-nodes",
+        "intelliprint",
+        "mail",
+        "printing",
+        "letters",
+        "postcards",
+        "postal",
+        "send letters",
+        "send postcards",
+        "direct mail",
+        "physical mail",
+        "snail mail",
+        "print and mail",
+        "automated mailing",
+        "postal service",
+        "mailhouse",
+        "uk mail"
+    ],
+    "author": {
+        "name": "Khushi Shah",
+        "email": "hello@intelliprint.net"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Intelliprint/n8n-nodes-intelliprint.git"
+    },
+    "scripts": {
+        "build": "n8n-node build",
+        "build:watch": "tsc --watch",
+        "dev": "n8n-node dev",
+        "lint": "n8n-node lint",
+        "lint:fix": "n8n-node lint --fix",
+        "release": "n8n-node release",
+        "prepublishOnly": "n8n-node prerelease"
+    },
+    "files": [
+        "dist"
+    ],
+    "n8n": {
+        "n8nNodesApiVersion": 1,
+        "strict": true,
+        "credentials": [
+            "dist/credentials/IntelliprintApi.credentials.js"
+        ],
+        "nodes": [
+            "dist/nodes/Intelliprint/Intelliprint.node.js"
+        ]
+    },
+    "devDependencies": {
+        "@n8n/node-cli": "*",
+        "eslint": "^9.39.2",
+        "prettier": "^3.7.4",
+        "release-it": "^19.0.4",
+        "typescript": "^5.9.3"
+    },
+    "peerDependencies": {
+        "n8n-workflow": "*"
+    }
+}
