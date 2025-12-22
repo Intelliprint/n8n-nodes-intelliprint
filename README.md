@@ -4,6 +4,8 @@ This is an n8n community node. It lets you send letters and postcards with Intel
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/sustainable-use-license/) workflow automation platform.
 
+This node is based on the [Intelliprint API Reference](https://docs.intelliprint.net/api).
+
 [Installation](#installation) | [Operations](#operations) | [Credentials](#credentials) | [Compatibility](#compatibility) | [Usage](#usage) | [Resources](#resources)
 
 ## Installation
