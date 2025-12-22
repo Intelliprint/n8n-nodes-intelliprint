@@ -1,6 +1,6 @@
 {
     "name": "n8n-nodes-intelliprint",
-    "version": "1.0.0",
+    "version": "0.0.1",
     "description": "Send letters and postcards with Intelliprint's n8n node",
     "license": "MIT",
     "homepage": "https://github.com/Intelliprint/n8n-nodes-intelliprint",
